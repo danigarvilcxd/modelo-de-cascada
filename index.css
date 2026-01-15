@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: rgb(255, 0, 0);
+}
+.color1 {
+    color: rgb(30, 218, 5);
+}
+#cabecera {
+    background-color: rgb(141, 113, 240);
+    font-size: 20px;
+    text-align: center;
+    padding: 10px;
+}
